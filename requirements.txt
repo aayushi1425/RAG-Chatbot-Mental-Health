@@ -1,0 +1,13 @@
+langchain
+langchain-community
+chromadb
+sentence-transformers
+chainlit
+python-dotenv
+pypdf
+tiktoken
+openai
+langchain-openai
+datasets
+pandas
+langchain-huggingface
